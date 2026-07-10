@@ -1,16 +1,18 @@
-## Hi there 👋
+# 💫 About Me:
+# Hi there, I'm Shubhjeet Bishwas 👋<br><br>I am an **RME (Reliability Maintenance Engineering) Coordinator at Amazon**, actively transitioning into a **Software Development Engineer (SDE)** role. <br><br>At Amazon, I manage complex technical systems, maximize equipment uptime, and drive root-cause analyses (RCA) for physical engineering infrastructure. I am taking that exact operational logic and scaling it into the digital world—building highly efficient **Backend Software Applications**, **Data Pipelines**, and **Automated Tools** using Python.<br><br>---<br><br>### 🚀 From Amazon RME to Amazon Tech<br>* **Customer Obsession & Ownership:** Proven track record of managing high-stakes fulfillment infrastructure to meet customer promises; now applying that same standard to writing clean, reliable, and fault-tolerant code.<br>* **Dive Deep (Problem Solving):** Translating years of physical system debugging and root-cause analysis straight into data structures, algorithm design, and software performance optimization.<br>* **SDE Focus:** Actively coding automated tools to replace manual workflows, building scalable REST APIs, and training in full-stack architecture.<br><br>---<br><br>### 🛠️ Tech Stack & Tools<br><br>**Languages & Backend Infrastructure**<br>![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54)<br>![SQL](https://img.shields.io/badge/SQL-CC2927?style=for-the-badge&logo=microsoft-sql-server&logoColor=white)<br>![FastAPI](https://img.shields.io/badge/FastAPI-005571?style=for-the-badge&logo=fastapi)<br>![Django](https://img.shields.io/badge/django-%23092E20.svg?style=for-the-badge&logo=django&logoColor=white)<br><br>**Data Operations & Data Science**<br>![Pandas](https://img.shields.io/badge/pandas-%23150458.svg?style=for-the-badge&logo=pandas&logoColor=white)<br>![NumPy](https://img.shields.io/badge/numpy-%23013243.svg?style=for-the-badge&logo=numpy&logoColor=white)<br><br>**Developer Environments & Systems**<br>![Git](https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white)<br>![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=for-the-badge&logo=github&logoColor=white)<br>![Docker](https://img.shields.io/badge/docker-%230db7ed.svg?style=for-the-badge&logo=docker&logoColor=white)<br>![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)<br><br>---<br><br>### 📂 Featured SDE Projects<br><br>#### ⚙️ [Project 1: Automated Maintenance Metrics & SLA Tracker]<br>*   **Description:** A backend application designed to intake equipment downtime logs, calculate metrics like MTBF (Mean Time Between Failures), and track SLA response windows automatically via an API.<br>*   **Tech Stack:** Python, FastAPI, SQLite, Pandas<br>*   [🔗 View Repository](https://github.com/Shubh-reaserch726-coder/Shubh-reaserch726-coder)<br><br>#### 📊 [Project 2: Log Parser & RCA Analytics Tool]<br>*   **Description:** An algorithmic script that reads raw system/machine text logs, isolates hardware error anomalies, and structures them into clear data insights to cut down investigation time.<br>*   **Tech Stack:** Python, Pandas, NumPy<br>*   [🔗 View Repository](https://github.com/Shubh-reaserch726-coder/Shubh-reaserch726-coder)<br><br>---<br><br>### 📊 GitHub Activity & Metrics<br><br>![Your GitHub Stats](https://github-readme-stats.vercel.app/api?username=Shubh-reaserch726-coder&show_icons=true&theme=dark&hide_border=true&title_color=FF9900)<br>![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=Shubh-reaserch726-coder&layout=compact&theme=dark&hide_border=true&title_color=FF9900)<br><br>---<br><br>### 🤝 Let's Connect<br>* **LinkedIn:** [linkedin.com/in/shubhjeet bishwas](https://linkedin.com/in/shubhjeet bishwas)<br>* **Internal Chime/Slack:** [@bishubhj]<br>* **Email:** [shubhjeetbishwas726@gmail.com]
 
-<!--
-**Shubh-reaserch726-coder/Shubh-reaserch726-coder** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
-Here are some ideas to get you started:
+## 🌐 Socials:
+[![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://instagram.com/shubhjeet_the_fly) [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/shubhjeet bishwas) 
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+# 💻 Tech Stack:
+![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) ![AWS](https://img.shields.io/badge/AWS-%23FF9900.svg?style=for-the-badge&logo=amazon-aws&logoColor=white) ![NumPy](https://img.shields.io/badge/numpy-%23013243.svg?style=for-the-badge&logo=numpy&logoColor=white) ![Pandas](https://img.shields.io/badge/pandas-%23150458.svg?style=for-the-badge&logo=pandas&logoColor=white) ![scikit-learn](https://img.shields.io/badge/scikit--learn-%23F7931E.svg?style=for-the-badge&logo=scikit-learn&logoColor=white) ![TensorFlow](https://img.shields.io/badge/TensorFlow-%23FF6F00.svg?style=for-the-badge&logo=TensorFlow&logoColor=white)
+# 📊 GitHub Stats:
+![](https://github-readme-stats.shion.dev/api?username=Shubh-reaserch726-coder&theme=dark&hide_border=false&include_all_commits=true&count_private=true)<br/>
+![](https://streak-stats.demolab.com/?user=Shubh-reaserch726-coder&theme=dark&hide_border=false)<br/>
+![](https://github-readme-stats.shion.dev/api/top-langs/?username=Shubh-reaserch726-coder&theme=dark&hide_border=false&include_all_commits=true&count_private=true&layout=compact)
+
+---
+[![](https://komarev.com/ghpvc/?username=Shubh-reaserch726-coder&icon=0&color=0)](https://visitcount.itsvg.in)
+
+<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
